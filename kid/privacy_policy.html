@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="宝贝积分 App 隐私政策" />
-  <title>宝贝积分 - 隐私政策</title>
+  <meta name="description" content="宝贝积分 App 儿童隐私保护政策" />
+  <title>宝贝积分 - 儿童隐私保护政策</title>
   <style>
     :root {
       --text: #1a1a1a;
@@ -44,10 +44,6 @@
       color: var(--muted);
       font-size: 0.9rem;
     }
-    .contact-email {
-      font-weight: 600;
-      color: var(--accent);
-    }
     h2 {
       font-size: 1.15rem;
       margin: 28px 0 12px;
@@ -67,30 +63,6 @@
     li { margin-bottom: 6px; }
     strong { font-weight: 600; }
     a { color: var(--accent); }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.92rem;
-      margin: 12px 0 20px;
-    }
-    th, td {
-      border: 1px solid var(--border);
-      padding: 10px 12px;
-      text-align: left;
-      vertical-align: top;
-    }
-    th {
-      background: #f5f5f5;
-      font-weight: 600;
-      width: 28%;
-    }
-    .notice {
-      background: #e3f2fd;
-      border-left: 4px solid var(--accent);
-      padding: 12px 14px;
-      margin: 16px 0;
-      font-size: 0.95rem;
-    }
     footer {
       margin-top: 40px;
       padding-top: 20px;
@@ -103,172 +75,18 @@
 <body>
   <article class="wrap">
     <header>
-      <h1>宝贝积分 隐私政策</h1>
-      <p class="meta">应用名称：宝贝积分 · 最后更新：2026年7月22日</p>
-      <p class="meta">联系邮箱：<a class="contact-email" href="mailto:super_soft@outlook.com">super_soft@outlook.com</a></p>
+      <h1>宝贝积分 儿童隐私保护政策</h1>
+      <p class="meta">应用名称：宝贝积分 · 最后更新：2026年8月1日</p>
+      <p class="meta">联系邮箱：<a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a></p>
+      <p class="meta">返回主隐私政策：<a href="./privacy_policy.html">《宝贝积分隐私政策》</a></p>
     </header>
 
-    <section id="intro">
-      <h2>引言</h2>
-      <p>「宝贝积分」（以下简称「本应用」）重视您的个人信息保护。本《隐私政策》说明我们如何收集、使用、存储、共享与保护您的个人信息，以及您享有的权利。</p>
-      <p>本应用主要面向家长或监护人，用于家庭场景下的积分与任务管理。请您在监护人陪同下阅读本政策；若您不同意本政策，请勿使用本应用。</p>
+    <section>
+      <p>本应用高度重视儿童个人信息的保护。鉴于本应用面向家长/监护人用于管理未成年人的日常记录，本政策专门说明我们如何处理涉及儿童的个人信息。若您为 14 周岁以下儿童的监护人，请仔细阅读本政策。</p>
     </section>
 
-    <section id="direct">
-      <h2>一、我们直接收集的信息</h2>
-      <p>本应用以设备本地存储为主，不要求注册账号。我们可能处理的信息包括：</p>
-      <ul>
-        <li>您主动录入的孩子昵称、头像（本地照片）、积分与任务记录；</li>
-        <li>您开启的功能所产生的本地备份文件（如适用）；</li>
-        <li>您通过系统权限提供的相册、通知等能力所涉及的数据（均在设备本地或按系统规则处理）。</li>
-      </ul>
-      <p>除为实现您主动选择的备份、分享等功能外，我们不会将上述子女信息上传至我们自有的服务器。在安卓版本，若您已购买高级版并主动使用「云存储备份」，您录入的积分与任务等数据经压缩编码后，将上传至华为 AppGallery Connect 云存储（由华为提供托管，详见下文 2.4）。</p>
-    </section>
-
-    <section id="device-uuid">
-      <h2>一.1 设备唯一标识</h2>
-      <p>为便于在换机、重装或恢复备份时识别同一设备并关联本地设置，本应用会在设备本地生成并保存一个设备唯一标识（UUID）。</p>
-      <ul>
-        <li><strong>iOS 版本</strong>：通过 Apple 系统 Keychain 保存该标识；</li>
-        <li><strong>Android 版本</strong>：会读取系统设备标识 <strong>Android ID</strong> 用于生成该标识；</li>
-        <li>该标识仅用于本地数据关联、备份恢复与匿名统计，不会用于追踪您的个人身份，也不会出售或共享给第三方。</li>
-      </ul>
-    </section>
-
-    <section id="sdk">
-      <h2>二、设备标识与第三方 SDK</h2>
-      <div class="notice">
-        为保障服务稳定、统计使用情况、展示开屏广告、提供安卓高级版购买与云备份，并满足合规要求，本应用在您点击「同意」《隐私政策》后，才会初始化下列第三方 SDK 或华为云服务组件。相关 SDK 可能收集设备信息，其中包括 <strong>Android ID</strong>（安卓设备标识符）。
-      </div>
-      <p>我们要求第三方在合法、正当、必要范围内处理信息。下列说明收集<strong>目的、方式与范围</strong>（具体以 SDK 提供方最新公示为准）。</p>
-      <p><strong>说明：</strong>下列 Android ID 相关说明主要适用于安卓版本；华为 IAP / AGC 组件仅适用于安卓版本；iOS 版本在您同意后亦可能初始化友盟统计 SDK，可能收集 IDFA 等设备标识（以 SDK 实际采集为准）。</p>
-
-      <h3>2.1 友盟+ 移动统计 SDK（U-App）</h3>
-      <table>
-        <tr><th>SDK 名称</th><td>友盟 SDK（友盟+ 移动统计）</td></tr>
-        <tr><th>服务类型</th><td>应用统计分析、性能与崩溃分析</td></tr>
-        <tr><th>运营方</th><td>友盟同欣（北京）科技有限公司 / 北京锐讯灵通科技有限公司（以友盟公示为准）</td></tr>
-        <tr><th>第三方隐私政策</th><td><a href="https://www.umeng.com/page/policy" rel="noopener noreferrer">https://www.umeng.com/page/policy</a></td></tr>
-        <tr><th>收集的个人信息类型</th><td>
-          <strong>Android ID</strong>（安卓设备标识，用于统计去重）；设备型号、操作系统版本、屏幕分辨率；网络类型（如 Wi-Fi/蜂窝）；应用版本、渠道信息；其他友盟文档列明的设备标识（如 OAID 等，以 SDK 实际采集为准）。
-        </td></tr>
-        <tr><th>收集目的</th><td>统计应用启动、功能使用与稳定性，改进产品体验；进行反作弊与数据校验。</td></tr>
-        <tr><th>收集方式</th><td>SDK 在您同意本政策后自动采集，并通过加密等方式传输至友盟服务器。</td></tr>
-        <tr><th>使用范围</th><td>用于聚合统计分析，不用于向您推送商业广告（统计 SDK 与广告 SDK 相互独立）。</td></tr>
-        <tr><th>初始化时机</th><td>仅在您同意《隐私政策》后初始化。</td></tr>
-      </table>
-
-      <h3>2.2 友盟+ 智能营销 SDK（U-AppWin 开屏广告）</h3>
-      <table>
-        <tr><th>SDK 名称</th><td>友盟 SDK（友盟+ 智能营销 / 开屏广告）</td></tr>
-        <tr><th>服务类型</th><td>开屏广告展示、广告效果统计</td></tr>
-        <tr><th>运营方</th><td>同上（以友盟公示为准）</td></tr>
-        <tr><th>第三方隐私政策</th><td><a href="https://www.umeng.com/page/policy" rel="noopener noreferrer">https://www.umeng.com/page/policy</a></td></tr>
-        <tr><th>收集的个人信息类型</th><td>
-          <strong>Android ID</strong>（安卓设备标识，用于广告投放与效果统计）；<strong>加速度传感器数据</strong>（设备三轴加速度数值，用于反作弊、广告效果统计及部分互动广告场景，详见 3.1）；设备型号、操作系统版本；网络状态、IP 地址（用于广告请求与反作弊）；广告展示、点击等行为数据；其他广告 SDK 文档列明的信息（以 SDK 实际采集为准）。
-        </td></tr>
-        <tr><th>收集目的</th><td>展示开屏广告、衡量广告效果、防止作弊与异常流量；加速度传感器数据用于识别异常设备/流量、支持摇一摇等互动创意（以广告素材实际类型为准）。</td></tr>
-        <tr><th>收集方式</th><td>SDK 在您同意本政策后自动采集；冷启动时可能请求广告素材；加速度数据通过 Android 系统传感器接口读取，可能经加密传输至友盟及其广告合作方。</td></tr>
-        <tr><th>使用范围</th><td>用于广告联盟相关业务，不向无关第三方出售您的个人信息。</td></tr>
-        <tr><th>初始化与展示时机</th><td>仅在您同意《隐私政策》后初始化；冷启动时可能展示开屏广告，您可等待结束或按界面提示跳过。</td></tr>
-      </table>
-
-      <h3>2.3 华为 HMS 应用内支付 SDK（仅 Android）</h3>
-      <table>
-        <tr><th>SDK / 服务名称</th><td>华为 HMS Core 应用内支付（IAP）</td></tr>
-        <tr><th>服务类型</th><td>安卓高级版一次性购买、订单校验与恢复购买</td></tr>
-        <tr><th>运营方</th><td>华为软件技术有限公司（以华为公示为准）</td></tr>
-        <tr><th>第三方说明</th><td><a href="https://developer.huawei.com/consumer/cn/doc/HMSCore-Guides/sdk-data-security-0000001050040893" rel="noopener noreferrer">HMS Core 数据安全说明</a></td></tr>
-        <tr><th>可能涉及的信息</th><td>华为账号下的订单与购买状态；设备型号、系统版本、应用包名与版本；网络状态。</td></tr>
-        <tr><th>收集目的</th><td>完成应用内购买、校验权益、恢复已购商品。</td></tr>
-        <tr><th>收集方式</th><td>在您进入购买页、发起购买或恢复购买时，通过华为 SDK 与华为服务器交互。</td></tr>
-        <tr><th>初始化时机</th><td>在您使用购买、恢复购买或相关权益校验功能时调用。</td></tr>
-      </table>
-
-      <h3>2.4 华为 AppGallery Connect 认证与云存储（仅 Android）</h3>
-      <table>
-        <tr><th>SDK / 服务名称</th><td>华为 AppGallery Connect 认证服务、云存储</td></tr>
-        <tr><th>服务类型</th><td>匿名登录标识、高级版用户数据云备份与恢复</td></tr>
-        <tr><th>运营方</th><td>华为软件技术有限公司（以华为公示为准）</td></tr>
-        <tr><th>第三方说明</th><td><a href="https://developer.huawei.com/consumer/cn/doc/development/AppGallery-connect-Guides/agc-privacy-introduction-0000001058769501" rel="noopener noreferrer">AGC 隐私说明</a></td></tr>
-        <tr><th>可能涉及的信息</th><td>AGC 匿名用户标识；您主动上传的备份文件（含孩子昵称、积分与任务等业务数据，经 gzip 压缩与 Base64 编码）；与已购商品关联的备份目录标识（哈希值）；设备与网络信息；已安装应用列表（AGC Cloud Storage SDK 内置声明，仅用于确认 HMS Core 等华为服务组件是否存在，不读取第三方应用信息）。</td></tr>
-        <tr><th>收集目的</th><td>保存您主动发起的云备份，并在换机或重装后恢复。</td></tr>
-        <tr><th>收集方式</th><td>同意本政策后可能预热匿名登录；实际上传仅在您点击备份或开启自动云备份时发生。</td></tr>
-        <tr><th>存储与删除</th><td>数据存储于华为云存储；可在应用内删除备份或联系我们协助处理。</td></tr>
-      </table>
-    </section>
-
-    <section id="permissions">
-      <h2>三、系统权限</h2>
-      <p>为实现功能，本应用可能申请以下权限（以实际系统为准）：</p>
-      <ul>
-        <li><strong>相册 / 媒体</strong>：为孩子选择头像图片（仅相册，不使用相机拍摄）；</li>
-        <li><strong>通知</strong>：任务提醒；</li>
-        <li><strong>存储 / 媒体访问</strong>：本地备份与文件导入导出；</li>
-        <li><strong>网络</strong>：连接应用商店与华为云服务、加载隐私政策、SDK 联网统计与广告。</li>
-      </ul>
-      <p>华为 IAP 与 AGC 云存储依赖网络连通，由 HMS Core 等系统组件提供能力，<strong>不额外申请</strong>与支付或云存储相关的敏感设备权限。</p>
-      <p>您可在系统「设置」中随时关闭权限；关闭后相关功能可能不可用。</p>
-
-      <h3>3.1 设备传感器信息（加速度传感器）</h3>
-      <p>经检测，本应用在安卓版本可能访问设备的<strong>加速度传感器</strong>。本应用自身积分、任务、备份等核心功能不依赖该传感器；相关读取主要由<strong>友盟开屏广告 SDK</strong>（见 2.2）在展示广告时触发。</p>
-      <table>
-        <tr><th>信息类型</th><td>加速度传感器数据（设备在 X/Y/Z 三轴的加速度数值，不含 GPS 等精确位置信息）。</td></tr>
-        <tr><th>收集目的</th><td>
-          识别异常设备与异常流量，进行广告反作弊；统计广告展示与互动效果；支持部分互动广告创意（如摇一摇类广告，以实际投放素材为准）。
-        </td></tr>
-        <tr><th>收集方式</th><td>
-          在您点击「同意」《隐私政策》后，当开屏广告 SDK 初始化、预加载或展示广告时，通过 Android 系统传感器 API 在设备端读取；本应用不将加速度原始数据保存至本地数据库，相关数据可能由 SDK 经加密等方式传输至友盟及其广告联盟合作方（以 SDK 提供方最新公示为准）。
-        </td></tr>
-        <tr><th>收集范围</th><td>
-          仅涉及运动/重力感应相关的加速度数值，不用于识别具体自然人身份；主要发生在冷启动展示开屏广告期间；已购买高级版（免开屏广告）的用户通常不再触发上述 SDK 流程；iOS 版本若集成广告类 SDK 且实际访问传感器，亦适用同类说明（以实际检测与 SDK 行为为准）。
-        </td></tr>
-        <tr><th>您的选择</th><td>
-          首次启动时可选择「暂不同意」并退出；已同意后可通过购买高级版免除开屏广告，或在系统设置中管理应用权限（若系统提供相关选项）。
-        </td></tr>
-      </table>
-    </section>
-
-    <section id="storage">
-      <h2>四、信息的存储与保留</h2>
-      <ul>
-        <li>您录入的业务数据默认保存在本设备，卸载应用可能被清除；</li>
-        <li>第三方 SDK 在其服务器上的保留期限以其隐私政策为准；</li>
-        <li>我们不会在自有服务器长期存储您孩子的积分明细；</li>
-        <li>iOS：若您主动使用 iCloud 备份，数据按 Apple iCloud 规则存储；</li>
-        <li>Android：若您已购买高级版并主动使用云存储备份，备份文件存储于华为 AppGallery Connect 云存储，卸载应用不会自动删除云端备份，您可在应用内删除或联系我们。</li>
-      </ul>
-    </section>
-
-    <section id="share">
-      <h2>五、信息共享与对外提供</h2>
-      <p>我们不会出售您的个人信息。仅在以下情形可能共享：</p>
-      <ul>
-        <li>经您明确同意；</li>
-        <li>为履行法律法规义务、司法或行政要求；</li>
-        <li>与上列第三方 SDK 服务提供方共享为实现功能所必要的信息。</li>
-      </ul>
-      <p>安卓版本集成友盟统计与广告 SDK，故可能向友盟提供含 <strong>Android ID</strong> 在内的设备信息；在您使用高级版购买、云备份时，还可能向华为提供订单校验、匿名标识及您主动上传的备份数据（以实现对应功能所必要为限）。</p>
-    </section>
-
-    <section id="rights">
-      <h2>六、您的权利</h2>
-      <p>您有权：</p>
-      <ul>
-        <li>查询、更正、删除本设备上的本地数据（通过应用内功能或卸载应用）；</li>
-        <li>撤回同意：安卓首次启动可选择「暂不同意」并退出；已同意后可在系统设置中清除应用数据并重新选择；</li>
-        <li>限制追踪：在系统设置中管理广告标识与权限；</li>
-        <li>就第三方 SDK 处理信息向友盟或华为行使权利，参见其官网隐私政策；</li>
-        <li>删除云端备份：可在应用内「设置」删除云存储备份，或通过邮件联系我们。</li>
-      </ul>
-      <p>如您对本政策有疑问，请发送邮件至 <a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a>，我们将在合理期限内回复。</p>
-    </section>
-
-    <section id="children">
-      <h2>七、儿童隐私保护（面向未成年人）</h2>
-      <p>本应用高度重视儿童个人信息的保护。鉴于本应用面向家长/监护人用于管理未成年人的日常记录，本章专门说明我们如何处理涉及儿童的个人信息。若您为 14 周岁以下儿童的监护人，请仔细阅读本章。</p>
-
-      <h3>1. 我们处理的儿童信息类型</h3>
+    <section>
+      <h2>1. 我们处理的儿童信息类型</h2>
       <p>在使用过程中，我们可能在必要范围内处理以下与儿童相关的信息：</p>
       <ul>
         <li>您为孩子录入的昵称（无需真实姓名）、头像（本地照片）；</li>
@@ -276,8 +94,10 @@
         <li>上述数据经压缩编码后的云备份文件（仅限您主动使用的云存储功能）。</li>
       </ul>
       <p>我们不会主动要求儿童直接提供个人信息，也不会出于功能之外的目的收集儿童的年龄、学校、住址等敏感个人信息。</p>
+    </section>
 
-      <h3>2. 处理目的与方式</h3>
+    <section>
+      <h2>2. 处理目的与方式</h2>
       <p>我们处理上述信息的唯一目的是为您提供积分管理与成长记录功能，包括：</p>
       <ul>
         <li>记录和展示孩子的任务、行为与积分数据；</li>
@@ -285,19 +105,25 @@
         <li>生成统计图表供监护人参考。</li>
       </ul>
       <p>我们不使用儿童个人信息进行自动化决策、用户画像或定向广告投放。</p>
+    </section>
 
-      <h3>3. 监护人同意机制</h3>
-      <p>本应用由监护人操作和管理。首次启动时，您需阅读并同意本《隐私政策》，该同意即视为监护人授权本应用按本政策所述方式处理儿童信息。您作为监护人，应确保所录入的儿童信息的准确性与合法性，并妥善保管设备与权限，防止儿童自行操作或提供信息。</p>
+    <section>
+      <h2>3. 监护人同意机制</h2>
+      <p>本应用由监护人操作和管理。首次启动时，您需阅读并同意本应用《隐私政策》，该同意即视为监护人授权本应用按本政策所述方式处理儿童信息。您作为监护人，应确保所录入的儿童信息的准确性与合法性，并妥善保管设备与权限，防止儿童自行操作或提供信息。</p>
+    </section>
 
-      <h3>4. 收集与使用规则</h3>
+    <section>
+      <h2>4. 收集与使用规则</h2>
       <ul>
         <li>未经监护人明确同意，我们不会超出上述目的收集或使用儿童个人信息；</li>
         <li>未经监护人同意，我们不会将儿童个人信息共享给第三方，法律另有规定的除外；</li>
         <li>我们不会出售儿童个人信息；</li>
-        <li>第三方 SDK（详见本政策第二章）可能通过技术方式收集设备标识信息，但该类收集不针对儿童，亦不会与具体儿童身份关联。</li>
+        <li>第三方 SDK（详见主隐私政策第二章）可能通过技术方式收集设备标识信息，但该类收集不针对儿童，亦不会与具体儿童身份关联。</li>
       </ul>
+    </section>
 
-      <h3>5. 监护人的权利</h3>
+    <section>
+      <h2>5. 监护人的权利</h2>
       <p>作为监护人，您有权：</p>
       <ul>
         <li>随时查看、更正或删除已录入的儿童信息（通过应用内功能）；</li>
@@ -305,33 +131,29 @@
         <li>撤回同意：在系统设置中清除应用数据并重新选择，或卸载应用；</li>
         <li>删除云端备份（通过应用内「设置」操作或联系我们）。</li>
       </ul>
-      <p>如您认为我们对儿童信息的处理超出必要范围或存在违规行为，可随时通过第九章的联系方式与我们沟通，我们将及时核查并处理。</p>
+      <p>如您认为我们对儿童信息的处理超出必要范围或存在违规行为，可随时通过下方联系方式与我们沟通，我们将及时核查并处理。</p>
+    </section>
 
-      <h3>6. 安全保护措施</h3>
+    <section>
+      <h2>6. 安全保护措施</h2>
       <p>我们采取以下措施保护儿童个人信息：</p>
       <ul>
         <li>业务数据以设备本地存储为主，默认不上传至外部服务器；</li>
-        <li>云备份数据经压缩编码后存储于华为 AppGallery Connect，该平台由华为提供基础安全保护（如访问控制、传输加密）；</li>
+        <li>云备份数据经压缩编码后存储于您选择的云端存储服务（安卓版为华为 AppGallery Connect，iOS 版为 Apple iCloud），由对应平台提供基础安全保护（如访问控制、传输加密）；</li>
         <li>我们遵守数据最小化原则，仅在功能必要范围内处理信息；</li>
         <li>我们建立了内部处理流程，在收到监护人关于儿童信息的投诉或请求后，于 15 个工作日内处理并反馈。</li>
       </ul>
-      <p>如您对本儿童隐私保护条款有任何疑问或建议，请发送邮件至 <a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a>，我们将尽快为您处理。</p>
     </section>
 
-    <section id="updates">
-      <h2>八、政策更新</h2>
-      <p>我们可能适时修订本政策，并通过应用内提示或更新版本说明。重大变更将再次征求您的同意（如法律法规要求）。请您定期查阅本政策。</p>
-    </section>
-
-    <section id="contact">
-      <h2>九、联系我们</h2>
+    <section>
+      <h2>联系我们</h2>
       <p>应用名称：宝贝积分</p>
       <p>联系邮箱：<a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a></p>
-      <p>如您对本隐私政策或个人信息处理（含设备 UUID、Android ID、加速度传感器、第三方 SDK 等）有任何问题、意见或投诉，请发送邮件至上述邮箱与我们联系。</p>
+      <p>如您对本儿童隐私保护政策有任何疑问、意见或建议，请发送邮件至上述邮箱与我们联系，我们将在收到邮件后的 15 个工作日内予以回复。</p>
     </section>
 
     <footer>
-      <p>本页面内容与「宝贝积分」应用内《隐私政策》保持一致，供应用商店审核与用户查阅。</p>
+      <p>本页面为「宝贝积分」独立儿童隐私保护政策，与《宝贝积分隐私政策》配套使用，供应用商店审核与用户查阅。</p>
     </footer>
   </article>
 </body>
