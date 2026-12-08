@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">咩啊 (MeAh) — 羊城暖釉 · 面向普通话母语者的粤语学习 App</title>
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --card: #FFFFFF;
+      --peach: #FCEAE3;
+      --custard: #FFF3DC;
+      --lavender: #EFEBF8;
+      --primary: #D96B43;
+      --text: #261E1B;
+      --muted: #6E625D;
+      --shadow: 0 10px 30px rgba(217, 107, 67, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
+      line-height: 1.7;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+    .brand img { width: 44px; height: 44px; border-radius: 12px; box-shadow: var(--shadow); }
+    .brand strong { font-size: 1.25rem; font-weight: 800; }
+    .nav { display: flex; gap: 8px; flex-wrap: wrap; }
+    .nav a, .lang-btn {
+      text-decoration: none;
+      color: var(--muted);
+      background: var(--card);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+    }
+    .nav a.active, .lang-btn.active { background: var(--primary); color: #fff; }
+    .hero {
+      background: linear-gradient(135deg, var(--peach), var(--custard));
+      border-radius: 28px;
+      padding: 32px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+    .hero-text { flex: 1; min-width: 240px; }
+    .pill {
+      display: inline-block;
+      background: rgba(255,255,255,0.85);
+      color: var(--primary);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 1.8rem; line-height: 1.3; }
+    .hero p { margin: 0; color: var(--muted); }
+    .hero img { width: 112px; height: 112px; border-radius: 28px; box-shadow: var(--shadow); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .card.peach { background: var(--peach); }
+    .card.custard { background: var(--custard); }
+    .card.lavender { background: var(--lavender); }
+    .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+    footer a { color: var(--primary); text-decoration: none; margin: 0 8px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="./index.html">
+        <img src="./icon.png" alt="咩啊 MeAh" />
+        <strong>咩啊 · MeAh</strong>
+      </a>
+      <div class="nav">
+        <a class="active" href="./index.html" id="nav-about">关于</a>
+        <a href="./support.html" id="nav-support">技术支持</a>
+        <a href="./privacy-policy.html" id="nav-privacy">隐私政策</a>
+        <a href="./terms.html" id="nav-terms">服务条款</a>
+        <button class="lang-btn active" id="btn-zh-Hans" onclick="setLang('zh-Hans')">简体</button>
+        <button class="lang-btn" id="btn-zh-Hant" onclick="setLang('zh-Hant')">繁體</button>
+        <button class="lang-btn" id="btn-en-US" onclick="setLang('en-US')">EN</button>
+      </div>
+    </div>
+
+    <section id="content-zh-Hans">
+      <div class="hero">
+        <div class="hero-text">
+          <span class="pill">羊城伴学 · 完全离线 · 无广告</span>
+          <h1>学粤语，从「咩啊」开始</h1>
+          <p>专为普通话母语者打造的粤语学习工具：LSHK 粤拼声韵调教学、九声六调盲听训练、200+ 实景短句、实景对话角色扮演与「递给对面看」口袋卡。</p>
+        </div>
+        <img src="./icon.png" alt="咩啊吉祥物" />
+      </div>
+      <div class="grid">
+        <div class="card lavender">
+          <h3>🔤 LSHK 粤拼声韵调</h3>
+          <p>19 声母、53 韵母与九声六调系统点读，专攻普通话母语者易混淆的入声尾音与调值阶梯。</p>
+        </div>
+        <div class="card custard">
+          <h3>🎓 12 单元 / 47 节结构课</h3>
+          <p>从发音入门、茶餐厅早茶、出行问路到逛街住宿、社区睇医生、职场沟通，循序渐进掌握地道粤语。</p>
+        </div>
+        <div class="card peach">
+          <h3>🗣️ 开口讲 & 8 大实景对话</h3>
+          <p>先想再说意图造句，本机离线语音识别逐要素判定，搭配茶楼、搭的士、睇医生等角色扮演脚本。</p>
+        </div>
+        <div class="card">
+          <h3>🃏 实景口袋卡 & SRS 复习</h3>
+          <p>支持「给对面看」超大字号模式应急沟通，配合艾宾浩斯 8 级间隔重复记忆曲线与错题本巩固。</p>
+        </div>
+        <div class="card">
+          <h3>🎧 100% 全库离线原声</h3>
+          <p>内置 1,953 条三向索引粤语音频，零流量秒播，还支持香港正字规范化兜底与语速自由调节。</p>
+        </div>
+        <div class="card">
+          <h3>🔒 零追踪、一次买断</h3>
+          <p>无需注册登录、无第三方广告。基础入门免费体验，Pro 一次永久买断，无任何自动续费。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="content-zh-Hant" class="hidden">
+      <div class="hero">
+        <div class="hero-text">
+          <span class="pill">羊城伴學 · 完全離線 · 無廣告</span>
+          <h1>學粵語，從「咩啊」開始</h1>
+          <p>專為普通話母語者打造的粵語學習工具：LSHK 粵拼聲韻調教學、九聲六調盲聽訓練、200+ 實景短句、實景對話角色扮演與「遞給對面看」口袋卡。</p>
+        </div>
+        <img src="./icon.png" alt="咩啊吉祥物" />
+      </div>
+      <div class="grid">
+        <div class="card lavender">
+          <h3>🔤 LSHK 粵拼聲韻調</h3>
+          <p>19 聲母、53 韻母與九聲六調系統點讀，專攻易混淆的入聲韻尾與調值階梯對比。</p>
+        </div>
+        <div class="card custard">
+          <h3>🎓 12 單元 / 47 節結構課</h3>
+          <p>涵蓋發音入門、廣式早茶、出行問路、逛街住宿、社區睇醫生與職場溝通，循序漸進學地道口語。</p>
+        </div>
+        <div class="card peach">
+          <h3>🗣️ 開口講 & 8 大實景對話</h3>
+          <p>意圖造句與本機離線語音識別判定，搭配茶餐廳點餐、搭的士、睇醫生等角色扮演劇本。</p>
+        </div>
+        <div class="card">
+          <h3>🃏 實景口袋卡 & SRS 複習</h3>
+          <p>支援「給對面看」超大字號模式應急溝通，結合 8 級間隔重複記憶演算法與錯題本鞏固。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="content-en-US" class="hidden">
+      <div class="hero">
+        <div class="hero-text">
+          <span class="pill">100% Offline · Zero Ads · No Account</span>
+          <h1>Learn Cantonese with MeAh (咩啊)</h1>
+          <p>A refined Cantonese learning companion for Mandarin speakers—featuring LSHK Jyutping phonetics, 9-tone ear training, 200+ practical phrases, offline speaking practice, and face-to-face pocket cards.</p>
+        </div>
+        <img src="./icon.png" alt="MeAh Mascot" />
+      </div>
+      <div class="grid">
+        <div class="card lavender">
+          <h3>🔤 LSHK Jyutping & 9 Tones</h3>
+          <p>Interactive 19 initials, 53 finals, and 9-tone pitch contour drills tailored to overcome Mandarin interference.</p>
+        </div>
+        <div class="card custard">
+          <h3>🎓 12 Units / 47 Structured Lessons</h3>
+          <p>Step-by-step path from phonetics and Yum Cha dim sum to transit, shopping, hotels, clinics, and work.</p>
+        </div>
+        <div class="card peach">
+          <h3>🗣️ Offline Speaking & Roleplay</h3>
+          <p>Intent-based sentence building evaluated locally on-device plus 8 real-world Guangzhou/HK roleplay dialogues.</p>
+        </div>
+        <div class="card">
+          <h3>🃏 Pocket Cards & SRS Review</h3>
+          <p>Large-type "Show to Locals" flashcards paired with an 8-stage spaced repetition schedule and mistake book.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 NM.TEAM · 咩啊 (MeAh) · <a href="./privacy-policy.html">隐私政策</a> · <a href="./support.html">技术支持</a> · <a href="./terms.html">服务条款</a></p>
+      <p>联系邮箱：<a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a></p>
+    </footer>
+  </div>
+
+  <script>
+    var TITLES = {
+      'zh-Hans': '咩啊 (MeAh) — 面向普通话母语者的粤语学习 App',
+      'zh-Hant': '咩啊 (MeAh) — 面向普通話母語者的粵語學習 App',
+      'en-US': 'MeAh (咩啊) — Offline Cantonese Learning Companion'
+    };
+    function setLang(lang) {
+      if (!TITLES[lang]) lang = 'zh-Hans';
+      ['zh-Hans', 'zh-Hant', 'en-US'].forEach(function (k) {
+        document.getElementById('content-' + k).classList.toggle('hidden', k !== lang);
+        document.getElementById('btn-' + k).classList.toggle('active', k === lang);
+      });
+      document.getElementById('page-title').textContent = TITLES[lang];
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>

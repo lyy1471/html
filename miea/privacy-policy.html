@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">隐私政策 · 咩啊 (MeAh)</title>
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --card: #FFFFFF;
+      --peach: #FCEAE3;
+      --primary: #D96B43;
+      --text: #261E1B;
+      --muted: #6E625D;
+      --shadow: 0 10px 30px rgba(217, 107, 67, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 28px;
+      padding: 32px 28px;
+      box-shadow: var(--shadow);
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid #EFE7DE;
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    h1 { margin: 0; font-size: 1.45rem; color: var(--primary); }
+    h2 { margin: 22px 0 8px; font-size: 1.08rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; }
+    .lang-switch { display: flex; gap: 8px; flex-wrap: wrap; }
+    .lang-switch button, .lang-switch a {
+      text-decoration: none;
+      background: var(--bg);
+      color: var(--muted);
+      border: none;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-switch button.active { background: var(--primary); color: #fff; }
+    a { color: var(--primary); }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>隐私政策 · 咩啊 (MeAh)</h1>
+      <div class="lang-switch">
+        <a href="./index.html">首页</a>
+        <a href="./support.html">技术支持</a>
+        <button id="btn-zh-Hans" class="active" onclick="setLang('zh-Hans')">简体中文</button>
+        <button id="btn-zh-Hant" onclick="setLang('zh-Hant')">繁體中文</button>
+        <button id="btn-en-US" onclick="setLang('en-US')">English</button>
+      </div>
+    </header>
+
+    <section id="content-zh-Hans">
+      <p class="meta">生效日期：2026 年 12 月 9 日 &nbsp;|&nbsp; 应用名称：咩啊 (MeAh)</p>
+      <p>我们高度重视您的隐私。<strong>「咩啊」</strong>是一款坚持完全离线运行的粤语学习应用，无需注册账号即可使用。</p>
+
+      <h2>1. 我们在设备本地处理的信息</h2>
+      <ul>
+        <li><strong>学习进度与偏好设置：</strong>您的词汇掌握状态、测验错题本、SRS 复习记录、收藏夹以及语速/主题/语言偏好均仅保存在您设备的本地存储（SQLite / SharedPreferences）中，绝不上传至任何服务器。</li>
+        <li><strong>麦克风与语音识别（可选）：</strong>当您主动使用「开口讲」或跟读练习功能时，应用会申请麦克风及系统语音识别权限。语音识别由系统在本机完成，临时录音文件仅保存在设备本地供您回放对比，不会上传、分享或用于任何模型训练。</li>
+        <li><strong>本地通知提醒（可选）：</strong>若您开启每日学习提醒，通知完全由操作系统在本地按您设定的时间触发。</li>
+        <li><strong>应用内购买（IAP）：</strong>「咩啊 Pro」一次性买断交易与恢复购买完全通过 Apple App Store（StoreKit 2）/ Google Play 官方通道处理，我们不接触也不存储您的支付账号或银行卡信息。</li>
+      </ul>
+
+      <h2>2. 信息共享与追踪声明</h2>
+      <ul>
+        <li>我们不向任何第三方出售、出租或共享您的任何数据。</li>
+        <li>本应用<strong>不包含</strong>任何第三方广告 SDK、行为统计 SDK 或跨应用追踪代码（<code>NSPrivacyTracking = false</code>）。</li>
+      </ul>
+
+      <h2>3. 数据保留与删除</h2>
+      <p>您可随时在「我的 → 重置学习进度」清空本机学习数据，或通过卸载应用彻底删除全部本地存储内容。</p>
+
+      <h2>4. 未成年人保护</h2>
+      <p>本应用为通用语言教育工具，不主动收集任何个人身份信息。未成年人请在监护人指导下使用与进行应用内购买。</p>
+
+      <h2>5. 联系我们</h2>
+      <p>如对本隐私政策有任何疑问，请通过邮件联系我们：<a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a></p>
+    </section>
+
+    <section id="content-zh-Hant" class="hidden">
+      <p class="meta">生效日期：2026 年 12 月 9 日 &nbsp;|&nbsp; 應用名稱：咩啊 (MeAh)</p>
+      <p>我們高度重視您的隱私。<strong>「咩啊」</strong>是一款堅持完全離線運行的粵語學習應用，無需註冊帳號即可使用。</p>
+
+      <h2>1. 我們在裝置本機處理的資訊</h2>
+      <ul>
+        <li><strong>學習進度與偏好設定：</strong>您的詞彙掌握狀態、測驗錯題本、SRS 複習紀錄、收藏夾及偏好設定均僅儲存在您的裝置本機中，不會上傳至任何伺服器。</li>
+        <li><strong>麥克風與語音識別（可選）：</strong>當您使用「開口講」或跟讀練習時，語音識別由系統於本機完成，臨時錄音僅供您自己回放對比，不會上傳或分享。</li>
+        <li><strong>應用內購買（IAP）：</strong>「咩啊 Pro」永久買斷與恢復購買均透過 Apple App Store / Google Play 官方通道完成，我們不蒐集任何付款資訊。</li>
+      </ul>
+
+      <h2>2. 追蹤與共享聲明</h2>
+      <p>本應用不包含任何第三方廣告或數據分析追蹤 SDK（<code>NSPrivacyTracking = false</code>），不向任何第三方出售或共享資料。</p>
+
+      <h2>3. 資料刪除</h2>
+      <p>您可隨時於應用內重置學習進度，或解除安裝應用以完全清除所有本機資料。</p>
+
+      <h2>4. 聯絡我們</h2>
+      <p>聯絡信箱：<a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a></p>
+    </section>
+
+    <section id="content-en-US" class="hidden">
+      <p class="meta">Effective Date: December 9, 2026 &nbsp;|&nbsp; App Name: MeAh (咩啊)</p>
+      <p>Your privacy matters. <strong>MeAh</strong> is a 100% offline Cantonese learning application with no user accounts and no server-side tracking.</p>
+
+      <h2>1. Data Processed Locally on Your Device</h2>
+      <ul>
+        <li><strong>Learning Progress &amp; Preferences:</strong> Vocabulary mastery, quiz mistake history, SRS schedules, favorites, and app preferences stay strictly on your device.</li>
+        <li><strong>Microphone &amp; Speech Recognition (Optional):</strong> When you choose to practice speaking or shadowing, speech recognition runs via your device's system speech engine. Temporary audio recordings stay strictly on-device for your own playback and are never uploaded.</li>
+        <li><strong>In-App Purchases:</strong> One-time lifetime Pro unlocks and purchase restorations are handled securely by Apple App Store (StoreKit) or Google Play. We never receive or store payment credentials.</li>
+      </ul>
+
+      <h2>2. Tracking &amp; Third-Party Sharing</h2>
+      <p>MeAh contains zero third-party ad networks, analytics SDKs, or cross-app trackers (<code>NSPrivacyTracking = false</code>). We never sell or share your data.</p>
+
+      <h2>3. Data Deletion &amp; Contact</h2>
+      <p>You can reset your progress anytime in Profile settings or uninstall the App to remove all local data. For questions, email <a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a>.</p>
+    </section>
+  </main>
+
+  <script>
+    var TITLES = {
+      'zh-Hans': '隐私政策 · 咩啊 (MeAh)',
+      'zh-Hant': '隱私權政策 · 咩啊 (MeAh)',
+      'en-US': 'Privacy Policy · MeAh (咩啊)'
+    };
+    function setLang(lang) {
+      if (!TITLES[lang]) lang = 'zh-Hans';
+      ['zh-Hans', 'zh-Hant', 'en-US'].forEach(function (k) {
+        document.getElementById('content-' + k).classList.toggle('hidden', k !== lang);
+        document.getElementById('btn-' + k).classList.toggle('active', k === lang);
+      });
+      document.getElementById('page-title').textContent = TITLES[lang];
+      document.documentElement.lang = lang;
+    }
+    (function () {
+      var q = new URLSearchParams(window.location.search).get('lang');
+      if (q === 'en' || q === 'en-US') setLang('en-US');
+      else if (q === 'zh-Hant' || q === 'zh-TW') setLang('zh-Hant');
+    })();
+  </script>
+</body>
+</html>

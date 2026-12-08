@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">技术支持 · 咩啊 (MeAh)</title>
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --card: #FFFFFF;
+      --peach: #FCEAE3;
+      --primary: #D96B43;
+      --text: #261E1B;
+      --muted: #6E625D;
+      --shadow: 0 10px 30px rgba(217, 107, 67, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 28px;
+      padding: 32px 28px;
+      box-shadow: var(--shadow);
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid #EFE7DE;
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    h1 { margin: 0; font-size: 1.45rem; color: var(--primary); }
+    h2 { margin: 22px 0 8px; font-size: 1.08rem; }
+    .faq-item {
+      background: var(--bg);
+      border-radius: 18px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .faq-item p { margin: 6px 0 0; color: var(--muted); font-size: 0.94rem; }
+    .lang-switch { display: flex; gap: 8px; flex-wrap: wrap; }
+    .lang-switch button, .lang-switch a {
+      text-decoration: none;
+      background: var(--bg);
+      color: var(--muted);
+      border: none;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-switch button.active { background: var(--primary); color: #fff; }
+    a { color: var(--primary); }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>技术支持 · 咩啊 (MeAh)</h1>
+      <div class="lang-switch">
+        <a href="./index.html">首页</a>
+        <a href="./privacy-policy.html">隐私政策</a>
+        <button id="btn-zh-Hans" class="active" onclick="setLang('zh-Hans')">简体中文</button>
+        <button id="btn-zh-Hant" onclick="setLang('zh-Hant')">繁體中文</button>
+        <button id="btn-en-US" onclick="setLang('en-US')">English</button>
+      </div>
+    </header>
+
+    <section id="content-zh-Hans">
+      <h2>联系客服与反馈</h2>
+      <p>如果您在使用 <strong>「咩啊」</strong> 过程中遇到内购恢复、发音播放、课程内容或权限设置问题，欢迎随时联系我们：</p>
+      <p>技术支持邮箱：<a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a>（通常在 1–2 个工作日内回复）</p>
+
+      <h2>常见问题 (FAQ)</h2>
+      <div class="faq-item">
+        <strong>1. 购买「咩啊 Pro」后换手机或重装怎么办？</strong>
+        <p>「咩啊 Pro」为一次性非消耗型买断商品。使用同一 Apple ID 打开「我的 → 恢复购买」或进入解锁页点击「恢复购买」，即可免费恢复全部权益。</p>
+      </div>
+      <div class="faq-item">
+        <strong>2. 没有网络可以使用吗？</strong>
+        <p>可以。全部词库、200 句实景短句、125 条常用语、课程以及 1,953 条本地粤语音频均静态内置，零流量完全离线可用。</p>
+      </div>
+      <div class="faq-item">
+        <strong>3. 「开口讲」语音识别无法启动怎么办？</strong>
+        <p>请前往系统「设置 → 咩啊」，确认已开启「麦克风」与「语音识别」权限，并保证设备处于安静环境。</p>
+      </div>
+      <div class="faq-item">
+        <strong>4. 如何调整粤语发音语速与界面语言？</strong>
+        <p>前往「我的」页面，即可自由拖动调节 0.5x–1.2x 发音语速，并切换简体中文、English、ไทย、Tiếng Việt 或 Bahasa Indonesia 界面。</p>
+      </div>
+    </section>
+
+    <section id="content-zh-Hant" class="hidden">
+      <h2>聯絡客服與回饋</h2>
+      <p>技術支援信箱：<a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a>（通常於 1–2 個工作日內回覆）</p>
+
+      <h2>常見問題 (FAQ)</h2>
+      <div class="faq-item">
+        <strong>1. 購買「咩啊 Pro」後換機或重裝怎麼辦？</strong>
+        <p>使用同一 Apple ID 進入「我的 → 恢復購買」即可免費恢復全部永久權益。</p>
+      </div>
+      <div class="faq-item">
+        <strong>2. 沒有網路可以使用嗎？</strong>
+        <p>可以。全部課程、短句與 1,953 條粵語音訊均內建於本機，完全離線可用。</p>
+      </div>
+      <div class="faq-item">
+        <strong>3. 「開口講」語音識別無法啟動怎麼辦？</strong>
+        <p>請前往系統「設定 → 咩啊」確認已開啟麥克風與語音識別權限。</p>
+      </div>
+    </section>
+
+    <section id="content-en-US" class="hidden">
+      <h2>Contact Support</h2>
+      <p>For purchase restoration, audio playback, or feedback on <strong>MeAh (咩啊)</strong>, please email us:</p>
+      <p>Support Email: <a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a> (replies within 1–2 business days)</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <strong>1. How do I restore my Pro unlock on a new device?</strong>
+        <p>MeAh Pro is a one-time non-consumable purchase. Open <strong>Profile → Restore Purchases</strong> with the same Apple ID to restore access for free.</p>
+      </div>
+      <div class="faq-item">
+        <strong>2. Does MeAh work offline?</strong>
+        <p>Yes. All lessons, vocabulary, 200+ phrases, and bundled Cantonese audio work 100% offline.</p>
+      </div>
+      <div class="faq-item">
+        <strong>3. Why isn't speaking practice recognizing my voice?</strong>
+        <p>Please enable Microphone and Speech Recognition permissions for MeAh in iOS Settings.</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    var TITLES = {
+      'zh-Hans': '技术支持 · 咩啊 (MeAh)',
+      'zh-Hant': '技術支援 · 咩啊 (MeAh)',
+      'en-US': 'Support · MeAh (咩啊)'
+    };
+    function setLang(lang) {
+      if (!TITLES[lang]) lang = 'zh-Hans';
+      ['zh-Hans', 'zh-Hant', 'en-US'].forEach(function (k) {
+        document.getElementById('content-' + k).classList.toggle('hidden', k !== lang);
+        document.getElementById('btn-' + k).classList.toggle('active', k === lang);
+      });
+      document.getElementById('page-title').textContent = TITLES[lang];
+      document.documentElement.lang = lang;
+    }
+    (function () {
+      var q = new URLSearchParams(window.location.search).get('lang');
+      if (q === 'en' || q === 'en-US') setLang('en-US');
+      else if (q === 'zh-Hant' || q === 'zh-TW') setLang('zh-Hant');
+    })();
+  </script>
+</body>
+</html>
