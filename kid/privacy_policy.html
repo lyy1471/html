@@ -3,158 +3,298 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="宝贝积分 App 儿童隐私保护政策" />
-  <title>宝贝积分 - 儿童隐私保护政策</title>
+  <meta name="description" content="宝贝积分 / KidPoint 隐私政策（中文 / English）" />
+  <title>宝贝积分 / KidPoint - 隐私政策 Privacy Policy</title>
   <style>
-    :root {
-      --text: #1a1a1a;
-      --muted: #555;
-      --border: #e0e0e0;
-      --bg: #fafafa;
-      --accent: #1565c0;
-    }
+    :root { --text:#1a1a1a; --muted:#555; --border:#e0e0e0; --bg:#fafafa; --accent:#1565c0; }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
-        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-      font-size: 16px;
-      line-height: 1.65;
-      color: var(--text);
-      background: var(--bg);
-    }
-    .wrap {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 32px 20px 48px;
-      background: #fff;
-      min-height: 100vh;
-    }
-    header {
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 20px;
-      margin-bottom: 28px;
-    }
-    h1 {
-      font-size: 1.75rem;
-      margin: 0 0 8px;
-      font-weight: 700;
-    }
-    .meta {
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-    h2 {
-      font-size: 1.15rem;
-      margin: 28px 0 12px;
-      font-weight: 600;
-      color: var(--accent);
-    }
-    h3 {
-      font-size: 1rem;
-      margin: 20px 0 10px;
-      font-weight: 600;
-    }
-    p { margin: 0 0 12px; }
-    ul {
-      margin: 0 0 12px;
-      padding-left: 1.25em;
-    }
-    li { margin-bottom: 6px; }
-    strong { font-weight: 600; }
-    a { color: var(--accent); }
-    footer {
-      margin-top: 40px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;
+           font-size:16px; line-height:1.65; color:var(--text); background:var(--bg); }
+    .wrap { max-width:760px; margin:0 auto; padding:32px 20px 48px; background:#fff; min-height:100vh; }
+    header { border-bottom:1px solid var(--border); padding-bottom:18px; margin-bottom:22px; }
+    h1 { font-size:1.6rem; margin:0 0 8px; font-weight:700; }
+    .meta { color:var(--muted); font-size:.9rem; }
+    h2 { font-size:1.12rem; margin:28px 0 12px; font-weight:600; color:var(--accent); }
+    p { margin:0 0 12px; }
+    ul { margin:0 0 12px; padding-left:1.3em; }
+    li { margin-bottom:6px; }
+    strong { font-weight:600; }
+    a { color:var(--accent); }
+    footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--border); color:var(--muted); font-size:.9rem; }
+    .lang-switch { display:flex; gap:8px; margin:0 0 18px; }
+    .lang-switch button { font:inherit; font-size:.9rem; padding:6px 16px; border-radius:20px;
+      border:1px solid var(--border); background:#fff; color:var(--muted); cursor:pointer; }
+    .lang-switch button.active { background:var(--accent); border-color:var(--accent); color:#fff; }
+    .lang { display:none; }
+    .lang.active { display:block; }
   </style>
 </head>
 <body>
-  <article class="wrap">
+<article class="wrap">
+  <div class="lang-switch">
+    <button id="btn-zh" onclick="showLang('zh')">中文</button>
+    <button id="btn-en" onclick="showLang('en')">English</button>
+  </div>
+
+  <!-- ===================== 中文 ===================== -->
+  <div id="lang-zh" class="lang">
     <header>
-      <h1>宝贝积分 儿童隐私保护政策</h1>
-      <p class="meta">应用名称：宝贝积分 · 最后更新：2026年8月1日</p>
+      <h1>宝贝积分 — 隐私政策</h1>
+      <p class="meta">最后更新：2026年10月26日</p>
       <p class="meta">联系邮箱：<a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a></p>
-      <p class="meta">返回主隐私政策：<a href="./privacy_policy.html">《宝贝积分隐私政策》</a></p>
     </header>
 
     <section>
-      <p>本应用高度重视儿童个人信息的保护。鉴于本应用面向家长/监护人用于管理未成年人的日常记录，本政策专门说明我们如何处理涉及儿童的个人信息。若您为 14 周岁以下儿童的监护人，请仔细阅读本政策。</p>
+      <h2>1. 引言</h2>
+      <p>「宝贝积分」（以下简称「本应用」）由开发者 KidPoint 运营，我们作为个人信息处理者，负责本政策所述信息的处理。本应用面向<strong>家长或监护人</strong>，用于家庭场景下管理孩子的习惯、任务、奖励与积分。儿童不应独立使用本应用，请由监护人操作。</p>
+      <p>若您位于欧盟经济区（EEA）或英国，您可依据本政策第 7 条行使相关权利，并有权向当地数据保护监管机构投诉。</p>
     </section>
 
     <section>
-      <h2>1. 我们处理的儿童信息类型</h2>
-      <p>在使用过程中，我们可能在必要范围内处理以下与儿童相关的信息：</p>
+      <h2>2. 我们收集与处理的信息</h2>
+      <p><strong>2.1 默认仅存于您设备本地</strong></p>
       <ul>
-        <li>您为孩子录入的昵称（无需真实姓名）、头像（本地照片）；</li>
-        <li>您为孩子记录的积分、任务、行为与奖励数据；</li>
-        <li>上述数据经压缩编码后的云备份文件（仅限您主动使用的云存储功能）。</li>
+        <li>孩子的昵称、头像（您选择的照片）、以及您可选填的出生日期；</li>
+        <li>您记录的积分、任务、习惯、行为与奖励数据；</li>
+        <li>用于关联本地数据与备份的设备标识（UUID）。</li>
       </ul>
-      <p>我们不会主动要求儿童直接提供个人信息，也不会出于功能之外的目的收集儿童的年龄、学校、住址等敏感个人信息。</p>
-    </section>
-
-    <section>
-      <h2>2. 处理目的与方式</h2>
-      <p>我们处理上述信息的唯一目的是为您提供积分管理与成长记录功能，包括：</p>
+      <p><strong>2.2 仅在您使用相应功能时上传至我们的服务器（nteam.cloud）</strong></p>
       <ul>
-        <li>记录和展示孩子的任务、行为与积分数据；</li>
-        <li>支持本地与云端备份恢复；</li>
-        <li>生成统计图表供监护人参考。</li>
+        <li><strong>AI 育儿问答</strong>：您的提问，以及所选孩子的昵称、性别、月龄（由出生日期换算，不发送生日原文）与近期记录摘要；点击「结合我家习惯给建议」时，还会发送该孩子的习惯、任务与奖励设置。</li>
+        <li><strong>成长报告</strong>：用于生成报告的聚合行为、任务数据。</li>
+        <li><strong>意见反馈</strong>：您提交的反馈内容。</li>
       </ul>
-      <p>我们不使用儿童个人信息进行自动化决策、用户画像或定向广告投放。</p>
-    </section>
-
-    <section>
-      <h2>3. 监护人同意机制</h2>
-      <p>本应用由监护人操作和管理。首次启动时，您需阅读并同意本应用《隐私政策》，该同意即视为监护人授权本应用按本政策所述方式处理儿童信息。您作为监护人，应确保所录入的儿童信息的准确性与合法性，并妥善保管设备与权限，防止儿童自行操作或提供信息。</p>
-    </section>
-
-    <section>
-      <h2>4. 收集与使用规则</h2>
+      <p>此外，若您开启云备份，您主动备份的数据将上传至下述第三方云服务。</p>
+      <p><strong>2.3 第三方 SDK 处理的信息（在您同意后）</strong></p>
       <ul>
-        <li>未经监护人明确同意，我们不会超出上述目的收集或使用儿童个人信息；</li>
-        <li>未经监护人同意，我们不会将儿童个人信息共享给第三方，法律另有规定的除外；</li>
-        <li>我们不会出售儿童个人信息；</li>
-        <li>第三方 SDK（详见主隐私政策第二章）可能通过技术方式收集设备标识信息，但该类收集不针对儿童，亦不会与具体儿童身份关联。</li>
+        <li><strong>AdMob</strong>（Google LLC，海外开屏广告）：设备标识、IP 地址、广告互动数据。在 EEA/英国，我们在展示个性化广告前通过 Google UMP 征求您的同意；未同意时仅投放非个性化广告。</li>
+        <li><strong>友盟+</strong>（中国大陆的统计，仅 Android 版本）：Android ID、设备型号、系统版本、网络类型。本应用已移除友盟广告 SDK，不再读取加速度传感器；HarmonyOS 版本不集成友盟统计 SDK。</li>
+        <li><strong>云备份</strong>：Apple iCloud（iOS），或华为 AppGallery Connect / Google Drive（Android / HarmonyOS），仅在您开启云备份时。</li>
+        <li>
+          <strong>华为 AppGallery Connect（AGC）认证服务、云存储（Cloud Storage）</strong>（华为软件技术有限公司，华为 Android / HarmonyOS 版本）<br />
+          <strong>收集的个人信息类型</strong>：AGC 为设备分配的匿名用户标识（UID）；您主动上传的备份文件内容（含孩子昵称、积分与任务等业务数据，经 gzip 压缩与 Base64 编码）；与已购商品关联的备份目录标识（由购买凭证派生的哈希值，不含完整支付卡号）；设备与网络信息（用于连接云存储）；<strong>软件安装列表（已安装应用列表，仅 Android 版本）</strong>。<br />
+          <strong>收集目的</strong>：在高级版功能下，将您主动发起的备份保存至云端，并在换机或重装后恢复；维持匿名会话以读写您账号目录下的备份对象。其中<strong>软件安装列表</strong>为 AGC Cloud Storage SDK 内置声明，<strong>仅用于确认 HMS Core 等华为服务组件是否存在以确保功能可用，不读取第三方应用信息，亦不会上传该信息</strong>；HarmonyOS 版本不读取安装列表。<br />
+          <strong>收集方式</strong>：您同意本政策后，本应用可能在后台预热匿名登录；实际上传仅在您点击「备份到云存储」或开启自动云备份且满足条件时发生。HarmonyOS 版本通过 AGC 认证服务与云存储的鸿蒙 SDK 完成同样的匿名鉴权与对象读写。<br />
+          <strong>存储地点与期限</strong>：数据存储于华为 AppGallery Connect 云存储，保留份数由应用内策略控制；您可在应用内删除备份或联系我们协助处理。<br />
+          <strong>隐私政策</strong>：<a href="https://developer.huawei.com/consumer/cn/doc/86741055">《华为 AppGallery Connect 隐私及安全声明》</a>
+        </li>
       </ul>
-    </section>
 
-    <section>
-      <h2>5. 监护人的权利</h2>
-      <p>作为监护人，您有权：</p>
+      <p><strong>2.4 设备传感器（加速度传感器）</strong></p>
+      <p>本应用<strong>不采集、不读取</strong>设备的加速度传感器数据。此前版本中，友盟开屏广告 SDK 可能在展示广告时读取该数据用于广告反作弊与互动创意；该广告 SDK 已在本版本中<strong>移除</strong>，仅保留友盟统计，因此应用不再访问加速度传感器。本应用的积分、任务、备份等核心功能均不依赖任何设备传感器。</p>
+
+      <p><strong>2.5 系统权限</strong></p>
+      <p>为实现功能，本应用可能向系统申请以下权限（以实际系统与您授予的权限为准）：</p>
       <ul>
-        <li>随时查看、更正或删除已录入的儿童信息（通过应用内功能）；</li>
-        <li>要求我们停止处理并删除涉及儿童的个人信息；</li>
-        <li>撤回同意：在系统设置中清除应用数据并重新选择，或卸载应用；</li>
-        <li>删除云端备份（通过应用内「设置」操作或联系我们）。</li>
+        <li><strong>相机（CAMERA，安卓）</strong>：仅在您主动使用「换设备迁移」并点击「开始扫描」时调用，用于扫描旧设备屏幕上的迁移二维码；不用于拍摄头像等其他场景，也不会在后台调用；HarmonyOS 版本调用系统扫码界面，应用自身不申请相机权限；</li>
+        <li><strong>相册 / 媒体</strong>：为您选择孩子头像、奖品或里程碑图片（通过系统相册选择器，不主动调用相机拍摄）；</li>
+        <li><strong>通知</strong>：发送任务提醒；</li>
+        <li><strong>存储 / 媒体访问</strong>：本地备份与文件导入导出；</li>
+        <li><strong>网络</strong>：连接应用商店、华为 AppGallery Connect 云服务、加载隐私政策链接，以及 SDK 联网统计。</li>
       </ul>
-      <p>如您认为我们对儿童信息的处理超出必要范围或存在违规行为，可随时通过下方联系方式与我们沟通，我们将及时核查并处理。</p>
+      <p>上述权限均在您同意本政策后、且仅在您实际使用对应功能时按系统规则申请；您可在系统「设置」中随时关闭，关闭后相关功能可能不可用。</p>
     </section>
 
     <section>
-      <h2>6. 安全保护措施</h2>
-      <p>我们采取以下措施保护儿童个人信息：</p>
+      <h2>3. 处理目的与法律依据</h2>
       <ul>
-        <li>业务数据以设备本地存储为主，默认不上传至外部服务器；</li>
-        <li>云备份数据经压缩编码后存储于您选择的云端存储服务（安卓版为华为 AppGallery Connect，iOS 版为 Apple iCloud），由对应平台提供基础安全保护（如访问控制、传输加密）；</li>
-        <li>我们遵守数据最小化原则，仅在功能必要范围内处理信息；</li>
-        <li>我们建立了内部处理流程，在收到监护人关于儿童信息的投诉或请求后，于 15 个工作日内处理并反馈。</li>
+        <li><strong>同意</strong>：展示广告、访问设备标识、向 AI 服务商发送数据。您可随时撤回同意（见第 7 条）。</li>
+        <li><strong>履行您请求的服务</strong>：云备份、订阅购买、生成报告与回答。</li>
+        <li><strong>合法利益</strong>：聚合统计、反作弊与服务稳定性，且不凌驾于您的权利之上。</li>
+      </ul>
+      <p>我们不出售个人信息，也不使用儿童数据进行画像或定向广告投放。</p>
+    </section>
+
+    <section>
+      <h2>4. AI 生成内容</h2>
+      <p>「AI 育儿问答」的回答由自动化 AI 系统生成，<strong>仅供参考</strong>，不构成专业的医疗、心理或教育建议。生成回答前，第 2.2 条所述信息会发送至 AI 服务商（智谱开放平台）。请勿在提问中填写身份证号、住址、电话等敏感信息。</p>
+    </section>
+
+    <section>
+      <h2>5. 数据存储与保留</h2>
+      <ul>
+        <li>您设备本地的数据，保留至您删除或卸载应用。</li>
+        <li>因 AI 问答 / 成长报告上传至服务器的数据，仅用于完成当次请求，不用于建立孩子的长期画像。</li>
+        <li>第三方 SDK 的保留期限以其各自政策为准（见第 8 条链接）。</li>
       </ul>
     </section>
 
     <section>
-      <h2>联系我们</h2>
-      <p>应用名称：宝贝积分</p>
-      <p>联系邮箱：<a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a></p>
-      <p>如您对本儿童隐私保护政策有任何疑问、意见或建议，请发送邮件至上述邮箱与我们联系，我们将在收到邮件后的 15 个工作日内予以回复。</p>
+      <h2>6. 信息共享与跨境传输</h2>
+      <p>我们不出售您的个人信息。仅在以下情形共享或传输：经您同意；履行法定义务或司法、行政要求；与为实现功能所必需的第三方服务商共享。</p>
+      <p>我们的服务器与 AI 服务商可能位于您所在国家/地区之外（包括中国，以及 Google 广告服务所在的美国）。涉及向 EEA/英国以外传输个人信息时，我们依据欧盟标准合同条款（SCC）等适当保障措施，或在适用时取得您的明确同意。</p>
     </section>
 
-    <footer>
-      <p>本页面为「宝贝积分」独立儿童隐私保护政策，与《宝贝积分隐私政策》配套使用，供应用商店审核与用户查阅。</p>
-    </footer>
-  </article>
+    <section>
+      <h2>7. 您的权利</h2>
+      <p>您有权：查询、更正、删除本设备上的数据（通过应用内功能或卸载）；撤回同意（可清除应用数据后重新选择）；在系统设置中管理广告标识与权限；就第三方 SDK 的处理向相应服务商行使权利；删除云端备份（应用内「设置」或联系我们）。</p>
+      <p><strong>若您位于 EEA/英国</strong>，依据 GDPR 第 15–21 条，您还享有：访问权、更正权、删除权（被遗忘权）、限制处理权、数据可携带权、反对权、撤回同意权，以及向当地监管机构<strong>投诉的权利</strong>。请发送邮件至下方邮箱，我们将在 30 日内回复。</p>
+    </section>
+
+    <section>
+      <h2>8. 儿童隐私保护</h2>
+      <p>本应用由家长/监护人操作，不会主动要求儿童直接提供个人信息。使用本应用即表示您确认自己是该儿童的家长或法定监护人，并代其同意本政策所述的处理。我们不会出售儿童数据，也不会据此建立广告画像。</p>
+      <p>详细的《儿童隐私保护政策》见：<a href="https://nteam.cloud/kidPoint/children_privacy_policy.html">children_privacy_policy.html</a>。</p>
+    </section>
+
+    <section>
+      <h2>9. 第三方隐私政策</h2>
+      <ul>
+        <li>Google（AdMob / Play / Drive）：<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+        <li>友盟（友盟+）：<a href="https://www.umeng.com/page/policy">https://www.umeng.com/page/policy</a></li>
+        <li>Apple（iCloud / App Store）：<a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></li>
+        <li>华为（AppGallery Connect）：<a href="https://developer.huawei.com/consumer/cn/doc/86741055">《华为 AppGallery Connect 隐私及安全声明》</a></li>
+        <li>智谱开放平台：<a href="https://www.zhipuai.cn/privacy">https://www.zhipuai.cn/privacy</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>10. 政策更新与联系我们</h2>
+      <p>我们可能适时修订本政策，重大变更将通过应用内提示或版本更新说明告知。继续使用即视为接受（法律允许范围内）。</p>
+      <p>应用名称：宝贝积分 / KidPoint<br />联系邮箱：<a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a></p>
+    </section>
+  </div>
+
+  <!-- ===================== English ===================== -->
+  <div id="lang-en" class="lang">
+    <header>
+      <h1>KidPoint — Privacy Policy</h1>
+      <p class="meta">Last updated: October 26, 2026</p>
+      <p class="meta">Contact: <a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a></p>
+    </header>
+
+    <section>
+      <h2>1. Introduction</h2>
+      <p>This app ("KidPoint" / "宝贝积分", "the App") is operated by the developer KidPoint. We act as the <strong>data controller</strong> for the processing described in this policy. The App is intended for <strong>parents / legal guardians</strong> to manage their children's habits, tasks, rewards and points in a family setting. Children are not expected to use the App independently.</p>
+      <p>If you are located in the European Economic Area (EEA) or the United Kingdom, you may exercise the rights in Section 7 and lodge a complaint with your local data protection supervisory authority.</p>
+    </section>
+
+    <section>
+      <h2>2. Data We Collect and Process</h2>
+      <p><strong>2.1 Stored only on your device by default</strong></p>
+      <ul>
+        <li>The child's nickname, avatar (a photo you choose) and any optional date of birth;</li>
+        <li>Points, tasks, habits, behaviors and rewards you record;</li>
+        <li>A device identifier (UUID) used to associate local data and backups.</li>
+      </ul>
+      <p><strong>2.2 Uploaded to our server (nteam.cloud) only when you use the feature</strong></p>
+      <ul>
+        <li><strong>AI Parenting Q&amp;A</strong>: your question plus the selected child's nickname, gender, age in months (derived from the date of birth; the raw date is not sent) and a recent activity summary. If you tap "Advise with my habits", that child's habits, tasks and reward settings are also sent.</li>
+        <li><strong>Growth report</strong>: aggregated behavior/task data used to generate a report.</li>
+        <li><strong>Feedback</strong>: the content you submit.</li>
+      </ul>
+      <p>If you enable cloud backup, the data you back up is uploaded to the third-party cloud services below.</p>
+      <p><strong>2.3 Processed by third-party SDKs (after you consent)</strong></p>
+      <ul>
+        <li><strong>AdMob</strong> (Google LLC, splash ads outside mainland China): device identifiers, IP address, ad interaction data. In the EEA/UK we request consent via Google UMP before personalized ads; otherwise only non-personalized ads are served.</li>
+        <li><strong>Umeng (友盟+)</strong> (analytics in mainland China; Android version only): Android ID, device model, OS version, network type. The Umeng ad SDK has been removed from the App, so no accelerometer data is read; the HarmonyOS version does not integrate the Umeng analytics SDK.</li>
+        <li><strong>Cloud backup</strong>: Apple iCloud (iOS), or Huawei AppGallery Connect / Google Drive (Android / HarmonyOS), only when you enable it.</li>
+        <li>
+          <strong>Huawei AppGallery Connect (AGC) Auth Service &amp; Cloud Storage</strong> (Huawei Software Technologies Co., Ltd.; Huawei Android / HarmonyOS versions)<br />
+          <strong>Data collected</strong>: the anonymous user identifier (UID) assigned by AGC; the backup content you actively upload (including the child's nickname, points and task data, gzip-compressed and Base64-encoded); a backup directory identifier linked to your purchased item (a hash derived from the purchase receipt, never a full card number); device and network information (to reach Cloud Storage); <strong>the list of installed apps (software installation list; Android version only)</strong>.<br />
+          <strong>Purpose</strong>: to store the backups you initiate in the cloud and restore them after switching devices or reinstalling, and to maintain an anonymous session for reading and writing objects under your own directory. The <strong>installed-app list</strong> is a built-in declaration of the AGC Cloud Storage SDK and is used <strong>solely to check whether Huawei service components such as HMS Core are present so that the feature works; it does not read information about third-party apps, and it is never uploaded</strong>; the HarmonyOS version does not read the installed-app list.<br />
+          <strong>Manner of collection</strong>: after you consent, the App may warm up anonymous sign-in in the background; actual uploads happen only when you tap "Back up to cloud storage" or enable automatic backup and its conditions are met. On HarmonyOS the same anonymous authentication and object read/write are performed through the AGC HarmonyOS SDK.<br />
+          <strong>Storage &amp; retention</strong>: data is stored in Huawei AppGallery Connect Cloud Storage, with the number of retained copies controlled by in-app settings; you can delete backups in the App or contact us for assistance.<br />
+          <strong>Privacy policy</strong>: <a href="https://developer.huawei.com/consumer/en/doc/86741055">Huawei AppGallery Connect Privacy and Security Statement</a>
+        </li>
+      </ul>
+
+      <p><strong>2.4 Device Sensors (Accelerometer)</strong></p>
+      <p>The App <strong>does not collect or read</strong> accelerometer data. In earlier versions, the Umeng splash-ad SDK could read such data while displaying ads for ad anti-fraud and interactive creatives; that ad SDK has been <strong>removed</strong> in this version, leaving only Umeng analytics, so the App no longer accesses the accelerometer. None of the App's core features (points, tasks, backup) depend on any device sensor.</p>
+
+      <p><strong>2.5 System Permissions</strong></p>
+      <p>To provide its features, the App may request the following permissions (subject to the actual system and the permissions you grant):</p>
+      <ul>
+        <li><strong>Camera (CAMERA, Android)</strong>: invoked only when you actively use "Switch device migration" and tap "Start scanning", to scan the migration QR code on the old device's screen; not used for taking avatars or other purposes, and never invoked in the background; the HarmonyOS version uses the system scanner UI and the App itself does not request camera permission;</li>
+        <li><strong>Photos / media</strong>: to let you choose a child's avatar, reward or milestone image (via the system photo picker; the camera is not actively used for this);</li>
+        <li><strong>Notifications</strong>: to send task reminders;</li>
+        <li><strong>Storage / media access</strong>: local backup and file import/export;</li>
+        <li><strong>Network</strong>: to connect to app stores, Huawei AppGallery Connect cloud services, load privacy-policy links, and for SDK analytics.</li>
+      </ul>
+      <p>All the above permissions are requested per system rules only after you consent to this policy and only when you actually use the corresponding feature; you can disable them at any time in system settings, after which the related features may be unavailable.</p>
+    </section>
+
+    <section>
+      <h2>3. Purposes and Legal Bases (GDPR Art. 6)</h2>
+      <ul>
+        <li><strong>Consent</strong> — showing ads, accessing device identifiers, sending data to the AI provider. You may withdraw consent at any time (Section 7).</li>
+        <li><strong>Performance of the service you request</strong> — cloud backup, subscription purchase, generating reports and answers.</li>
+        <li><strong>Legitimate interests</strong> — aggregate statistics, fraud prevention and service stability, where these do not override your rights.</li>
+      </ul>
+      <p>We do not sell personal data and do not use children's data for profiling or behavioral advertising.</p>
+    </section>
+
+    <section>
+      <h2>4. AI-Generated Content</h2>
+      <p>Responses in the AI Q&amp;A feature are generated by an automated AI system and are provided <strong>for reference only</strong>; they are not professional medical, psychological or educational advice. Before generating an answer, the data described in Section 2.2 is sent to the AI provider (Zhipu AI / 智谱开放平台). Please do not include sensitive information (ID numbers, addresses, phone numbers) in your questions.</p>
+    </section>
+
+    <section>
+      <h2>5. Storage and Retention</h2>
+      <ul>
+        <li>Data on your device remains until you delete it or uninstall the App.</li>
+        <li>Data uploaded for AI Q&amp;A / reports is processed transiently for that request and is not used to build a long-term profile of your child.</li>
+        <li>Third-party SDK retention periods are governed by each provider's own policy (links in Section 8).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Sharing and International Transfers</h2>
+      <p>We do not sell your personal data. We share or transfer it only: with your consent; to comply with legal obligations or judicial/administrative requests; or with third-party providers as necessary to deliver the features.</p>
+      <p>Our server and the AI provider may be located outside your country (including in China and the United States for Google advertising services). Where personal data is transferred outside the EEA/UK, we rely on appropriate safeguards such as the EU Standard Contractual Clauses (SCCs) or, where applicable, your explicit consent.</p>
+    </section>
+
+    <section>
+      <h2>7. Your Rights</h2>
+      <p>You may access, correct or delete data on your device (via in-app features or by uninstalling), withdraw consent (by clearing app data and choosing again), manage advertising identifiers and permissions in system settings, exercise rights with third-party SDK providers, and delete cloud backups (in-app "Settings" or by contacting us).</p>
+      <p><strong>If you are in the EEA/UK</strong>, under GDPR Art. 15–21 you also have the right to: access, rectification, erasure ("right to be forgotten"), restriction of processing, data portability, objection, withdrawal of consent, and the right to <strong>lodge a complaint</strong> with your local supervisory authority. Email us below and we will respond within 30 days.</p>
+    </section>
+
+    <section>
+      <h2>8. Children's Privacy</h2>
+      <p>The App is operated by parents/guardians and does not ask children to provide personal information directly. By using the App you confirm you are the child's parent or legal guardian and consent on their behalf to the processing described here. We do not sell children's data and do not build advertising profiles from it.</p>
+      <p>A detailed Children's Privacy Policy is available at: <a href="https://nteam.cloud/kidPoint/children_privacy_policy.html">children_privacy_policy.html</a>.</p>
+    </section>
+
+    <section>
+      <h2>9. Third-Party Privacy Policies</h2>
+      <ul>
+        <li>Google (AdMob / Play / Drive): <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+        <li>Umeng (友盟+): <a href="https://www.umeng.com/page/policy">https://www.umeng.com/page/policy</a></li>
+        <li>Apple (iCloud / App Store): <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></li>
+        <li>Huawei (AppGallery Connect): <a href="https://developer.huawei.com/consumer/en/doc/86741055">Huawei AppGallery Connect Privacy and Security Statement</a></li>
+        <li>Zhipu AI (智谱开放平台): <a href="https://www.zhipuai.cn/privacy">https://www.zhipuai.cn/privacy</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>10. Changes and Contact</h2>
+      <p>We may update this policy from time to time; material changes will be announced in the App or in a version update. Continued use constitutes acceptance where permitted by law.</p>
+      <p>App: KidPoint (宝贝积分)<br />Email: <a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a></p>
+    </section>
+  </div>
+
+  <footer>
+    <p>© KidPoint · 本页同时提供中文与英文版本 / This page is available in Chinese and English.</p>
+  </footer>
+</article>
+
+<script>
+  function showLang(l) {
+    document.querySelectorAll('.lang').forEach(function (el) { el.classList.remove('active'); });
+    document.getElementById('lang-' + l).classList.add('active');
+    document.getElementById('btn-zh').classList.remove('active');
+    document.getElementById('btn-en').classList.remove('active');
+    document.getElementById('btn-' + l).classList.add('active');
+    document.documentElement.lang = (l === 'zh') ? 'zh-CN' : 'en';
+    try { localStorage.setItem('kidpoint_pp_lang', l); } catch (e) {}
+  }
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('kidpoint_pp_lang'); } catch (e) {}
+    var lang = saved || ((navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en');
+    showLang(lang);
+  })();
+</script>
 </body>
 </html>

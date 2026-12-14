@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隐私政策 | 星境 · Lumina</title>
+  <style>
+    :root {
+      --bg: #0b0b10;
+      --card: #14141c;
+      --border: #2a2620;
+      --gold: #d4b886;
+      --text: #f3efe6;
+      --muted: #9c97a8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: radial-gradient(circle at top, #181622 0%, var(--bg) 65%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      color: var(--gold);
+      letter-spacing: 0.02em;
+    }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .lang-switch button {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .lang-switch button.active {
+      color: #0b0b10;
+      background: var(--gold);
+      border-color: var(--gold);
+      font-weight: 600;
+    }
+    h2 {
+      font-size: 1.1rem;
+      color: var(--gold);
+      margin-top: 26px;
+      margin-bottom: 8px;
+    }
+    p, li { color: var(--text); font-size: 0.96rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
+    a { color: var(--gold); }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1 id="page-title">隐私政策 · 星境 (Lumina)</h1>
+      <div class="lang-switch">
+        <button id="btn-zh-Hans" class="active" onclick="setLang('zh-Hans')">简体中文</button>
+        <button id="btn-zh-Hant" onclick="setLang('zh-Hant')">繁體中文</button>
+        <button id="btn-en-US" onclick="setLang('en-US')">English</button>
+      </div>
+    </header>
+
+    <section id="content-zh-Hans">
+      <p class="meta">生效日期：2026 年 12 月 5 日 &nbsp;|&nbsp; 应用名称：星境（Lumina）</p>
+      <p>我们非常重视您的隐私与个人信息保护。本隐私政策旨在说明您在使用「星境」（以下简称“本应用”）时，我们如何处理您的数据。</p>
+
+      <h2>1. 我们收集与处理的信息</h2>
+      <ul>
+        <li><strong>本地存储数据：</strong>您的个人偏好设置（如昵称、出生日期/星座偏好、语言选择）、每日运势缓存、灵魂测评结果及历史占卜记录默认保存在您的设备本地存储中，用于提供连续的个人使用体验。</li>
+        <li><strong>在线 AI 解盘请求数据：</strong>当您主动发起 AI 深度解盘或追问请求时，您所输入的问题文本、抽牌结果、测评摘要及语言偏好会通过加密的 HTTPS 连接发送至我们的服务端接口，仅用于生成当次占卜解读结果。</li>
+        <li><strong>应用内购买（IAP）：</strong>星尘券购买通过 Apple App Store（StoreKit）官方支付通道完成，我们不会收集或存储您的银行卡或 Apple ID 密码等支付敏感信息。</li>
+      </ul>
+
+      <h2>2. 广告追踪与数据共享</h2>
+      <ul>
+        <li>我们不会向任何第三方出售您的个人数据。</li>
+        <li>本应用不包含第三方广告追踪 SDK，也不会跨应用或跨网站追踪您的行为（<code>NSPrivacyTracking = false</code>）。</li>
+      </ul>
+
+      <h2>3. 数据存储与删除</h2>
+      <ul>
+        <li>保存在设备本地的占卜记录与个人设置，您可随时在应用内删除，或通过卸载本应用完全清除。</li>
+        <li>如涉及服务端缓存记录删除请求，请通过下方联系邮箱与我们联系，我们将在核实后尽快处理。</li>
+      </ul>
+
+      <h2>4. 未成年人保护</h2>
+      <p>本应用主要面向具备完全民事行为能力的用户提供娱乐与自我探索内容。如您为未成年人，请在监护人指导下使用。</p>
+
+      <h2>5. 免责声明</h2>
+      <p>本应用提供的塔罗占卜、运势与性格测评内容仅供娱乐、文化交流与自我反思参考，不构成任何医疗、心理诊疗、法律或财务投资建议。</p>
+
+      <h2>6. 联系我们</h2>
+      <p>如对本隐私政策有任何疑问，请联系：<a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a></p>
+    </section>
+
+    <section id="content-zh-Hant" class="hidden">
+      <p class="meta">生效日期：2026 年 12 月 5 日 &nbsp;|&nbsp; 應用名稱：星境（Lumina）</p>
+      <p>我們非常重視您的隱私與個人資料保護。本隱私權政策旨在說明您在使用「星境」（以下簡稱「本應用」）時，我們如何處理您的資料。</p>
+
+      <h2>1. 我們蒐集與處理的資訊</h2>
+      <ul>
+        <li><strong>本機儲存資料：</strong>您的個人偏好設定（如暱稱、出生日期/星座偏好、語言選擇）、每日運勢快取、靈魂測評結果及歷史占卜紀錄預設儲存在您的裝置本機儲存空間中，用於提供連續的個人使用體驗。</li>
+        <li><strong>線上 AI 解盤請求資料：</strong>當您主動發起 AI 深度解盤或追問請求時，您所輸入的問題文字、抽牌結果、測評摘要及語言偏好會透過加密的 HTTPS 連線傳送至我們的伺服器介面，僅用於產生當次占卜解讀結果。</li>
+        <li><strong>App 內購買（IAP）：</strong>星塵券購買透過 Apple App Store（StoreKit）官方付款通道完成，我們不會蒐集或儲存您的信用卡或 Apple ID 密碼等付款敏感資訊。</li>
+      </ul>
+
+      <h2>2. 廣告追蹤與資料分享</h2>
+      <ul>
+        <li>我們不會向任何第三方出售您的個人資料。</li>
+        <li>本應用不包含第三方廣告追蹤 SDK，亦不會跨應用或跨網站追蹤您的行為（<code>NSPrivacyTracking = false</code>）。</li>
+      </ul>
+
+      <h2>3. 資料儲存與刪除</h2>
+      <ul>
+        <li>儲存在裝置本機的占卜紀錄與個人設定，您可隨時於應用內刪除，或透過解除安裝本應用完全清除。</li>
+        <li>如涉及伺服器端快取紀錄刪除請求，請透過下方聯絡信箱與我們聯繫，我們將於核實後儘速處理。</li>
+      </ul>
+
+      <h2>4. 未成年人保護</h2>
+      <p>本應用主要面向具備完全行為能力的使用者提供娛樂與自我探索內容。若您為未成年人，請於監護人指導下使用。</p>
+
+      <h2>5. 免責聲明</h2>
+      <p>本應用提供的塔羅占卜、運勢與性格測評內容僅供娛樂、文化交流與自我反思參考，不構成任何醫療、心理診療、法律或投資建議。</p>
+
+      <h2>6. 聯絡我們</h2>
+      <p>如對本隱私權政策有任何疑問，請聯繫：<a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a></p>
+    </section>
+
+    <section id="content-en-US" class="hidden">
+      <p class="meta">Effective Date: December 5, 2026 &nbsp;|&nbsp; App Name: Lumina (Tarot &amp; Daily Soul)</p>
+      <p>We value your privacy. This Privacy Policy explains how <strong>Lumina</strong> ("the App") handles your information.</p>
+
+      <h2>1. Information We Process</h2>
+      <ul>
+        <li><strong>Local Device Data:</strong> Your profile preferences (such as nickname, birth date/zodiac preferences, language setting), daily fortune cache, quiz results, and reading history are stored locally on your device to provide a personalized experience.</li>
+        <li><strong>Online AI Reading Requests:</strong> When you request an AI Deep Reading or follow-up question, your submitted question, drawn cards, quiz summary, and selected language are transmitted securely over HTTPS to our API solely to generate your reading result.</li>
+        <li><strong>In-App Purchases (IAP):</strong> Consumable Stardust purchases are processed securely through Apple App Store (StoreKit). We never collect or store your payment card details or Apple ID credentials.</li>
+      </ul>
+
+      <h2>2. Tracking and Data Sharing</h2>
+      <ul>
+        <li>We do not sell your personal information to third parties.</li>
+        <li>The App does not include third-party advertising trackers and does not track you across other apps or websites (<code>NSPrivacyTracking = false</code>).</li>
+      </ul>
+
+      <h2>3. Data Retention &amp; Deletion</h2>
+      <ul>
+        <li>Locally stored history and preferences can be cleared within the App or removed by uninstalling the App.</li>
+        <li>For any server-side data deletion inquiries, please contact us via the email address below.</li>
+      </ul>
+
+      <h2>4. Children's Privacy</h2>
+      <p>The App is intended for general entertainment and personal reflection. Minors should use the App under parental or guardian guidance.</p>
+
+      <h2>5. Disclaimer</h2>
+      <p>Tarot readings, daily horoscopes, and personality assessments provided by the App are for entertainment and personal reflection only, and do not constitute medical, psychological, legal, or financial advice.</p>
+
+      <h2>6. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us at: <a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a></p>
+    </section>
+  </main>
+
+  <script>
+    var TITLES = {
+      'zh-Hans': '隐私政策 · 星境 (Lumina)',
+      'zh-Hant': '隱私權政策 · 星境 (Lumina)',
+      'en-US': 'Privacy Policy · Lumina'
+    };
+    function setLang(lang) {
+      if (!TITLES[lang]) lang = 'zh-Hans';
+      ['zh-Hans', 'zh-Hant', 'en-US'].forEach(function (k) {
+        document.getElementById('content-' + k).classList.toggle('hidden', k !== lang);
+        document.getElementById('btn-' + k).classList.toggle('active', k === lang);
+      });
+      document.getElementById('page-title').textContent = TITLES[lang];
+      document.documentElement.lang = lang;
+    }
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      if (q === 'en' || q === 'en-US') setLang('en-US');
+      else if (q === 'zh-Hant' || q === 'zh-TW') setLang('zh-Hant');
+      else if (q === 'zh-Hans' || q === 'zh-CN') setLang('zh-Hans');
+    })();
+  </script>
+</body>
+</html>

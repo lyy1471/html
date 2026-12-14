@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>技术支持 | 星境 · Lumina</title>
+  <style>
+    :root {
+      --bg: #0b0b10;
+      --card: #14141c;
+      --border: #2a2620;
+      --gold: #d4b886;
+      --text: #f3efe6;
+      --muted: #9c97a8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: radial-gradient(circle at top, #181622 0%, var(--bg) 65%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      color: var(--gold);
+    }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .lang-switch button {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .lang-switch button.active {
+      color: #0b0b10;
+      background: var(--gold);
+      border-color: var(--gold);
+      font-weight: 600;
+    }
+    .subtitle { color: var(--muted); margin: 0 0 20px; }
+    h2 {
+      font-size: 1.1rem;
+      color: var(--gold);
+      margin-top: 26px;
+      margin-bottom: 10px;
+    }
+    .faq-item {
+      border-top: 1px solid var(--border);
+      padding: 14px 0;
+    }
+    .faq-item strong { color: var(--text); display: block; margin-bottom: 4px; }
+    .faq-item p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    a { color: var(--gold); }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1 id="page-title">技术支持 · 星境 (Lumina)</h1>
+      <div class="lang-switch">
+        <button id="btn-zh-Hans" class="active" onclick="setLang('zh-Hans')">简体中文</button>
+        <button id="btn-zh-Hant" onclick="setLang('zh-Hant')">繁體中文</button>
+        <button id="btn-en-US" onclick="setLang('en-US')">English</button>
+      </div>
+    </header>
+
+    <section id="content-zh-Hans">
+      <p class="subtitle">黑金星月塔罗占卜、灵魂探索与 AI 深度解盘</p>
+      <h2>联系我们</h2>
+      <p>如果您在使用「星境 (Lumina)」过程中遇到任何问题、建议、内购异常或数据隐私咨询，欢迎通过邮件联系我们：</p>
+      <p>技术支持邮箱：<a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a>（通常将在 1–2 个工作日内回复）</p>
+
+      <h2>常见问题</h2>
+      <div class="faq-item">
+        <strong>1. 为什么 AI 深度解盘提示网络错误或超时？</strong>
+        <p>请确认您的设备已连接稳定的互联网（Wi-Fi 或蜂窝网络）。若请求失败或触发安全拦截，系统不会扣除您的星尘券，可稍后重试。</p>
+      </div>
+      <div class="faq-item">
+        <strong>2. 历史占卜记录与已解锁的 AI 报告保存在哪里？</strong>
+        <p>占卜记录、灵魂测评与已解锁的 AI 深度报告保存在您的设备本地存储中，历史回看不再重复扣费。卸载应用后本地数据将被清除。</p>
+      </div>
+      <div class="faq-item">
+        <strong>3. 如何切换应用语言（简体中文 / 繁體中文 / English）？</strong>
+        <p>您可以在「我的 → 语言设置」中随时切换界面语言与 AI 深度解盘输出语言。</p>
+      </div>
+      <div class="faq-item">
+        <strong>4. 占卜与运势内容是否具有现实指导效力？</strong>
+        <p>本应用所有塔罗牌阵、运势与性格测评内容仅供娱乐与自我反思参考，不构成医疗、心理诊疗、法律或投资建议。</p>
+      </div>
+    </section>
+
+    <section id="content-zh-Hant" class="hidden">
+      <p class="subtitle">黑金星月塔羅占卜、靈魂探索與 AI 深度解盤</p>
+      <h2>聯絡我們</h2>
+      <p>如果您在使用「星境 (Lumina)」過程中遇到任何問題、建議、內購異常或資料隱私諮詢，歡迎透過電子郵件聯絡我們：</p>
+      <p>技術支援信箱：<a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a>（通常將於 1–2 個工作日內回覆）</p>
+
+      <h2>常見問題</h2>
+      <div class="faq-item">
+        <strong>1. 為什麼 AI 深度解盤提示網路錯誤或逾時？</strong>
+        <p>請確認您的裝置已連線穩定的網際網路（Wi-Fi 或行動網路）。若請求失敗或觸發安全攔截，系統不會扣除您的星塵券，可稍後重試。</p>
+      </div>
+      <div class="faq-item">
+        <strong>2. 歷史占卜紀錄與已解鎖的 AI 報告儲存在哪裡？</strong>
+        <p>占卜紀錄、靈魂測評與已解鎖的 AI 深度報告儲存在您的裝置本機儲存空間中，歷史回看不會重複扣費。解除安裝應用後本機資料將被清除。</p>
+      </div>
+      <div class="faq-item">
+        <strong>3. 如何切換應用語言（繁體中文 / 簡體中文 / English）？</strong>
+        <p>您可以在「我的 → 語言設定」中隨時切換介面語言與 AI 深度解盤輸出語言。</p>
+      </div>
+      <div class="faq-item">
+        <strong>4. 占卜與運勢內容是否具有現實指導效力？</strong>
+        <p>本應用所有塔羅牌陣、運勢與性格測評內容僅供娛樂與自我反思參考，不構成醫療、心理診療、法律或投資建議。</p>
+      </div>
+    </section>
+
+    <section id="content-en-US" class="hidden">
+      <p class="subtitle">Black-Gold Celestial Tarot, Soul Exploration &amp; AI Deep Readings</p>
+      <h2>Contact Support</h2>
+      <p>If you encounter any issues, purchase questions, feedback, or privacy inquiries while using <strong>Lumina</strong>, please reach out to us:</p>
+      <p>Support Email: <a href="mailto:super_soft@outlook.com">super_soft@outlook.com</a> (We typically reply within 1–2 business days.)</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <strong>1. Why did my AI Deep Reading fail or time out?</strong>
+        <p>Please ensure your device has a stable internet connection (Wi-Fi or cellular). If a request fails, no Stardust credit is deducted and you can safely retry.</p>
+      </div>
+      <div class="faq-item">
+        <strong>2. Where are my readings and unlocked AI reports stored?</strong>
+        <p>Your reading journal, quiz results, and unlocked AI reports are stored locally on your device so you can revisit them anytime without extra charges. Uninstalling the App removes local data.</p>
+      </div>
+      <div class="faq-item">
+        <strong>3. How do I switch languages (English / 简体中文 / 繁體中文)?</strong>
+        <p>Go to <strong>Profile → Language</strong> inside the App to switch both the interface language and AI reading output language anytime.</p>
+      </div>
+      <div class="faq-item">
+        <strong>4. Are readings intended as professional advice?</strong>
+        <p>All tarot spreads, horoscopes, and assessments are for entertainment and personal reflection only, and do not constitute medical, psychological, legal, or financial advice.</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    var TITLES = {
+      'zh-Hans': '技术支持 · 星境 (Lumina)',
+      'zh-Hant': '技術支援 · 星境 (Lumina)',
+      'en-US': 'Support · Lumina'
+    };
+    function setLang(lang) {
+      if (!TITLES[lang]) lang = 'zh-Hans';
+      ['zh-Hans', 'zh-Hant', 'en-US'].forEach(function (k) {
+        document.getElementById('content-' + k).classList.toggle('hidden', k !== lang);
+        document.getElementById('btn-' + k).classList.toggle('active', k === lang);
+      });
+      document.getElementById('page-title').textContent = TITLES[lang];
+      document.documentElement.lang = lang;
+    }
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      if (q === 'en' || q === 'en-US') setLang('en-US');
+      else if (q === 'zh-Hant' || q === 'zh-TW') setLang('zh-Hant');
+      else if (q === 'zh-Hans' || q === 'zh-CN') setLang('zh-Hans');
+    })();
+  </script>
+</body>
+</html>
